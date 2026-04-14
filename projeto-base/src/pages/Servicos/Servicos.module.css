@@ -1,0 +1,62 @@
+/* Container geral */
+.container {
+  padding: 40px;
+  background: #0b0f1a;
+  min-height: 100vh;
+  color: white;
+}
+
+/* Título estilo F1 */
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  border-left: 6px solid #e10600;
+  padding-left: 12px;
+}
+
+/* Grid de cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Card estilo F1 */
+.card {
+  background: linear-gradient(135deg, #111827, #1f2937);
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+  border: 1px solid #222;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Efeito vermelho lateral */
+.card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 4px;
+  background: #e10600;
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(225, 6, 0, 0.3);
+}
+
+/* Título do card */
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+}
+
+/* Texto */
+.card p {
+  color: #ccc;
+  font-size: 0.95rem;
+}

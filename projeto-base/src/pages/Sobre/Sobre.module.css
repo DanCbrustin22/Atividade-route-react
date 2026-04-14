@@ -1,0 +1,95 @@
+.container {
+  padding: 40px;
+  color: white;
+}
+
+.title {
+  font-size: 3rem;
+  border-left: 6px solid #e10600;
+  padding-left: 10px;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.tabs button {
+  background: #111;
+  color: rgb(52, 29, 29);
+  border: 1px solid #333;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.tabs button:hover {
+  background: #e10600;
+}
+
+/* TIMELINE */
+.timeline {
+  border-left: 3px solid #e10600;
+  padding-left: 20px;
+}
+
+.timelineItem {
+  margin-bottom: 20px;
+  animation: fadeUp 0.5s ease forwards;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* TABELA */
+.table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.table th {
+  background: #e10600;
+  padding: 10px;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+/* ANIMAÇÃO */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

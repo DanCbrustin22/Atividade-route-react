@@ -1,0 +1,63 @@
+.container {
+  background: #0b0d17;
+  min-height: 100vh;
+  color: white;
+  padding: 40px;
+}
+
+/* HEADER */
+.header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+/* TABELA */
+.tableContainer {
+  background: #11131f;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* TABELA */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* CABEÇALHO */
+.table thead {
+  background: #1c1f2e;
+}
+
+.table th {
+  text-align: left;
+  padding: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* LINHAS */
+.table td {
+  padding: 15px;
+  border-bottom: 1px solid #222;
+}
+
+/* HOVER */
+.table tbody tr:hover {
+  background: #1a1d2b;
+}
+
+/* DESTAQUE */
+.nome {
+  font-weight: bold;
+}
+
+.pontos {
+  font-weight: bold;
+  color: #e10600;
+}

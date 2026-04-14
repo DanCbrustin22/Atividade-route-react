@@ -1,0 +1,58 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b0d17;
+  padding: 15px 40px;
+  border-bottom: 2px solid #e10600;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo span { color: #e10600; }
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.menu a {
+  color: #ccc;
+  text-decoration: none;
+  position: relative;
+}
+
+.menu a:hover {
+  color: white;
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 0;
+  background: #e10600;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.subscribe {
+  background: #e10600;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+}
